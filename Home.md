@@ -1,0 +1,1 @@
+Welcome to the Nincraft Electric Boogaloo 2: Revenge of the Fallen wiki! This wiki will cover the changes made in NEB2 that differ from your normal installation of these mods, especially recipe and gameplay changes.
