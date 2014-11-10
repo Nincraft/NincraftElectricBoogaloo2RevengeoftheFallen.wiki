@@ -1,4 +1,3 @@
-# Blood Magic Changes
 Blood Magic has had a few of its recipes altered to both make it harder to obtain items meant for late to end game content, as well as further its theme as a dark magic mod.
 
 ## Crafting Recipe Changes
