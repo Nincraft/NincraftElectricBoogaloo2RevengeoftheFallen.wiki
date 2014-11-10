@@ -1,0 +1,28 @@
+Here are all the miscellaneous changes made to the modpack, that don't necessarily fit into a specific mod.
+
+==Torch Recipe Unification==
+Torch recipes are all consistent, and every variation gives the correct amount of torches as a result.  Coal/Charcoal both give 4 torches, while torchberries gives 5.  This pattern has been applied to any "stick" item, Carpenter's Block, and Stone Rods.  For Example:
+
+{| class="wikitable"
+|Coal
+|-
+|Stone Rod
+|}
+
+Will craft 4 stone torches, while
+
+{| class="wikitable"
+|Torchberries
+|-
+|Stick
+|}
+
+Will craft 5 vanilla torches, and
+
+{| class="wikitable"
+|Torchberries
+|-
+|Carpenter's Block
+|}
+
+Will craft 5 Carpenter's Torches.
