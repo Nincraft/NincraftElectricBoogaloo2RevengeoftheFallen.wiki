@@ -1,1 +1,0 @@
-Be sure to [create an issue](https://github.com/Nincraft/NincraftElectricBoogaloo2RevengeoftheFallen/issues) if you run into any problems when using our pack. If you need additional support, email us at support@nincraft.com or send us a tweet [@NinMinecraft](https://twitter.com/NinMinecraft)
