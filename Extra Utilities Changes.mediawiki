@@ -2,7 +2,7 @@ Extra Utilities has had every RF generator recipe changed to balance out how eas
 
 ==Crafting Recipe Changes==
 {|class="wikitable"
-!colspan="3"|Survivalist Generator
+!colspan="3"| [https://github.com/Nincraft/NincraftElectricBoogaloo2RevengeoftheFallen/blob/master/scripts/NEB2%20ExU%20Tweaks.zs#L31-L42 Survivalist Generator]
 |-
 |Cobblestone
 |Cobblestone
@@ -18,7 +18,7 @@ Extra Utilities has had every RF generator recipe changed to balance out how eas
 |}
 
 {|class="wikitable"
-!colspan="3"|Furnace Generator
+!colspan="3"| [https://github.com/Nincraft/NincraftElectricBoogaloo2RevengeoftheFallen/blob/master/scripts/NEB2%20ExU%20Tweaks.zs#L31-L42 Furnace Generator]
 |-
 |Iron Ingot
 |Iron Ingot
@@ -34,7 +34,7 @@ Extra Utilities has had every RF generator recipe changed to balance out how eas
 |}
 
 {|class="wikitable"
-!colspan="3"|Lava Generator
+!colspan="3"| [https://github.com/Nincraft/NincraftElectricBoogaloo2RevengeoftheFallen/blob/master/scripts/NEB2%20ExU%20Tweaks.zs#L57-L68 Lava Generator]
 |-
 |Nether Brick
 |Nether Brick
@@ -50,7 +50,7 @@ Extra Utilities has had every RF generator recipe changed to balance out how eas
 |}
 
 {|class="wikitable"
-!colspan="3"|Ender Generator
+!colspan="3"| [https://github.com/Nincraft/NincraftElectricBoogaloo2RevengeoftheFallen/blob/master/scripts/NEB2%20ExU%20Tweaks.zs#L70-L81 Ender Generator]
 |-
 |Pulsating Iron
 |Pulsating Iron
@@ -66,7 +66,7 @@ Extra Utilities has had every RF generator recipe changed to balance out how eas
 |}
 
 {|class="wikitable"
-!colspan="3"|Heated Redstone Generator
+!colspan="3"| [https://github.com/Nincraft/NincraftElectricBoogaloo2RevengeoftheFallen/blob/master/scripts/NEB2%20ExU%20Tweaks.zs#L83-L94 Heated Redstone Generator]
 |-
 |Ignatius Ingot
 |Ignatius Ingot
@@ -82,7 +82,7 @@ Extra Utilities has had every RF generator recipe changed to balance out how eas
 |}
 
 {|class="wikitable"
-!colspan="3"|Culinary Generator
+!colspan="3"| [https://github.com/Nincraft/NincraftElectricBoogaloo2RevengeoftheFallen/blob/master/scripts/NEB2%20ExU%20Tweaks.zs#L96-L107 Culinary Generator]
 |-
 |Bricks
 |Bricks
@@ -98,7 +98,7 @@ Extra Utilities has had every RF generator recipe changed to balance out how eas
 |}
 
 {|class="wikitable"
-!colspan="3"|Potion Generator
+!colspan="3"| [https://github.com/Nincraft/NincraftElectricBoogaloo2RevengeoftheFallen/blob/master/scripts/NEB2%20ExU%20Tweaks.zs#L109-L120 Potion Generator]
 |-
 |Nether Bricks
 |Nether Bricks
@@ -114,7 +114,7 @@ Extra Utilities has had every RF generator recipe changed to balance out how eas
 |}
 
 {|class="wikitable"
-!colspan="3"|Solar Generator
+!colspan="3"| [https://github.com/Nincraft/NincraftElectricBoogaloo2RevengeoftheFallen/blob/master/scripts/NEB2%20ExU%20Tweaks.zs#L122-L133 Solar Generator]
 |-
 |Cobalt Ingot
 |Clear Glass
@@ -130,7 +130,7 @@ Extra Utilities has had every RF generator recipe changed to balance out how eas
 |}
 
 {|class="wikitable"
-!colspan="3"|TNT Generator
+!colspan="3"| [https://github.com/Nincraft/NincraftElectricBoogaloo2RevengeoftheFallen/blob/master/scripts/NEB2%20ExU%20Tweaks.zs#L135-L146 TNT Generator]
 |-
 |Obsidian
 |Obsidian
@@ -146,7 +146,7 @@ Extra Utilities has had every RF generator recipe changed to balance out how eas
 |}
 
 {|class="wikitable"
-!colspan="3"|Pink Generator
+!colspan="3"| [https://github.com/Nincraft/NincraftElectricBoogaloo2RevengeoftheFallen/blob/master/scripts/NEB2%20ExU%20Tweaks.zs#L135-L146 Pink Generator]
 |-
 |Mystical Pink Petal
 |Mystical Pink Petal
@@ -162,7 +162,7 @@ Extra Utilities has had every RF generator recipe changed to balance out how eas
 |}
 
 {|class="wikitable"
-!colspan="3"|High Temperature Furnace Generator
+!colspan="3"| [https://github.com/Nincraft/NincraftElectricBoogaloo2RevengeoftheFallen/blob/master/scripts/NEB2%20ExU%20Tweaks.zs#L161-L172 High Temperature Furnace Generator]
 |-
 |Steel Ingot
 |Steel Ingot
@@ -178,7 +178,7 @@ Extra Utilities has had every RF generator recipe changed to balance out how eas
 |}
 
 {|class="wikitable"
-!colspan="3"|Nether Star Generator
+!colspan="3"| [https://github.com/Nincraft/NincraftElectricBoogaloo2RevengeoftheFallen/blob/master/scripts/NEB2%20ExU%20Tweaks.zs#L174-L185 Nether Star Generator]
 |-
 |Titanium Ingot
 |Desichalkos Ingot
