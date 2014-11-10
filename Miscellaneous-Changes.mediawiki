@@ -1,6 +1,6 @@
 Here are all the miscellaneous changes made to the modpack, that don't necessarily fit into a specific mod.
 
-==Torch Recipe Unification==
+==[https://github.com/Nincraft/NincraftElectricBoogaloo2RevengeoftheFallen/blob/master/scripts/NEB2%20Vanilla%20Tweaks.zs#L108-L129 Torch Recipe Unification]==
 Torch recipes are all consistent, and every variation gives the correct amount of torches as a result.  Coal/Charcoal both give 4 torches, while torchberries gives 5.  This pattern has been applied to any "stick" item, Carpenter's Block, and Stone Rods.  For Example:
 
 {| class="wikitable"
