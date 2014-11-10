@@ -3,4 +3,4 @@ In an effort to prolong gameplay and balance out progression, NEB2 has made many
 ==[[Blood-Magic-Changes|Blood Magic]]==
 ==[[EnderStorage-Changes|EnderStorage]]==
 ==[[Extra-Utilities-Changes|Extra Utilities]]==
-==[[Vanilla-Changes|Vanilla Changes]]==
+==[[Miscellaneous-Changes|Misc. Changes]]==
