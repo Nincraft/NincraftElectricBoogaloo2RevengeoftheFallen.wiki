@@ -18,7 +18,7 @@ Extra Utilities has had every RF generator recipe changed to balance out how eas
 |}
 
 {|class="wikitable"
-!colspan="3"| [https://github.com/Nincraft/NincraftElectricBoogaloo2RevengeoftheFallen/blob/master/scripts/NEB2%20ExU%20Tweaks.zs#L31-L42 Furnace Generator]
+!colspan="3"| [https://github.com/Nincraft/NincraftElectricBoogaloo2RevengeoftheFallen/blob/master/scripts/NEB2%20ExU%20Tweaks.zs#L44-L55 Furnace Generator]
 |-
 |Iron Ingot
 |Iron Ingot
