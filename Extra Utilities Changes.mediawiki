@@ -113,10 +113,82 @@ Extra Utilities has had every RF generator recipe changed to balance out how eas
 |Energetic Alloy
 |}
 
-- '''High Temperature Furnace Generator''': TBD.
+{|class="wikitable"
+!colspan="3"|Solar Generator
+|-
+|Cobalt Ingot
+|Clear Glass
+|Cobalt Ingot
+|-
+|Cobalt Ingot
+|Advanced Photovoltaic Cell
+|Cobalt Ingot
+|-
+|Vibrant Alloy
+|Redstone Energy Cell Frame
+|Vibrant Alloy
+|}
 
-- '''Pink Generator''': TBD.
+{|class="wikitable"
+!colspan="3"|TNT Generator
+|-
+|Obsidian
+|Obsidian
+|Obsidian
+|-
+|Obsidian
+|
+|Obsidian
+|-
+|Energetic Alloy
+|Leadstone Energy Cell Frame
+|Energetic Alloy
+|}
 
-- '''Solar Generator''': TBD.
+{|class="wikitable"
+!colspan="3"|Pink Generator
+|-
+|Mystical Pink Petal
+|Mystical Pink Petal
+|Mystical Pink Petal
+|-
+|Mystical Pink Petal
+|Survivalist Generator
+|Mystical Pink Petal
+|-
+|Mystical Pink Petal
+|Mystical Pink Petal
+|Mystical Pink Petal
+|}
 
-- '''TNT Generator''': TBD.
+{|class="wikitable"
+!colspan="3"|High Temperature Furnace Generator
+|-
+|Steel Ingot
+|Steel Ingot
+|Steel Ingot
+|-
+|Steel Ingot
+|Furance Generator
+|Steel Ingot
+|-
+|Steel Ingot
+|Steel Ingot
+|Steel Ingot
+|}
+
+{|class="wikitable"
+!colspan="3"|Nether Star Generator
+|-
+|Titanium Ingot
+|Desichalkos Ingot
+|Titanium Ingot
+|-
+|Voidmetal Ingot
+|Nether Star
+|Voidmetal Ingot
+|-
+|Vibrant Alloy
+|Redstone Energy Cell Frame
+|Vibrant Alloy
+|}
