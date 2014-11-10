@@ -1,1 +1,10 @@
-Welcome to the Nincraft Electric Boogaloo 2: Revenge of the Fallen wiki! This wiki will cover the changes made in NEB2 that differ from your normal installation of these mods, especially [[Modpack-Changes|recipe and gameplay changes]].
+Welcome to the '''Nincraft Electric Boogaloo 2: Revenge of the Fallen''' wiki! This wiki will cover the vast amount of changes made to the content within the pack that will differ from the normal installation of these mods.  Such changes include, but aren't limited to, those made to the world generation, crafting recipes, and various mechanics such as power generation/consumption rates.  To see what changes have been made, feel free to browse the wiki via the <tt>Pages</tt> panel on the side, or click one of the links below:
+
+==[[Modpack-Changes|Crafting Recipe & Gameplay Mechanic Changes]]==
+===[[Blood-Magic-Changes|Blood Magic]]===
+===[[EnderStorage-Changes|EnderStorage]]===
+===[[Extra-Utilities-Changes|Extra Utilities]]===
+===[[Miscellaneous-Changes|Misc.]]===
+==[[Generation-Changes|World & Ore Generation Changes]]==
+===[[World-Generation-Changes|World Generation]]===
+===[[Ore-Generation-Changes|Ore Generation]]===
