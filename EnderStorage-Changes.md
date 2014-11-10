@@ -1,4 +1,3 @@
-# EnderStorage Changes
 EnderStorage has had its recipes changed to make teleporting items and fluids harder to achieve.
 
 ## Crafting Recipe Changes
