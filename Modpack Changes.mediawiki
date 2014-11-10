@@ -1,6 +1,13 @@
-In an effort to prolong gameplay and balance out progression, NEB2 has made many changes to recipes across the pack.  Below are changes we've made, grouped by mod.
+In an effort to prolong gameplay and balance out progression, NEB2 has made extensive use of MineTweaker and ModTweaker to alter the way players gain access to content.  Below are links to the appropriate pages for the changes we've made to each mod.
 
 ==[[Blood-Magic-Changes|Blood Magic]]==
+Blood Magic was changed to make heavy use of Metallurgy's Sanguinite Ore, along with various other fantasy metals.
+
 ==[[EnderStorage-Changes|EnderStorage]]==
+EnderStorage was changed to prolong the time before players gain access to cross-dimensional transport of items and fluids.
+
 ==[[Extra-Utilities-Changes|Extra Utilities]]==
+Extra Utilities was changed to make their generators more expensive, as power generation should be more of a mid-game goal, rather than the first thing a player makes.
+
 ==[[Miscellaneous-Changes|Misc.]]==
+Various other things have been changed throughout the pack, and those that don't fit into a mod listed above will be listed here.
