@@ -1,0 +1,50 @@
+EnderStorage has had its recipes changed to make teleporting items and fluids harder to achieve.
+
+==Crafting Recipe Changes==
+{|class="wikitable"
+!colspan="3"|Ender Chest
+|-
+|Blaze Rod
+|Any Wool Block
+|Blaze Rod
+|-
+|Ender-Infused Obsidian
+|Resonant Strongbox
+|Ender-Infused Obsidian
+|-
+|Blaze Rod
+|Eye of Ender
+|Blaze Rod
+|}
+
+{|class="wikitable"
+!colspan="3"|Ender Pouch
+|-
+|Infused String
+|Any Wool Block
+|Infused String
+|-
+|Leather
+|Resonant Satchel
+|Leather
+|-
+|Infused String
+|Resonant Ender Bucket
+|Infused String
+|}
+
+{|class="wikitable"
+!colspan="3"|Ender Tank
+|-
+|Blaze Rod
+|Any Wool Block
+|Blaze Rod
+|-
+|Ender-Infused Obsidian
+|Resonant Portable Tank
+|Ender-Infused Obsidian
+|-
+|Blaze Rod
+|Eye of Ender
+|Blaze Rod
+|}
