@@ -4,6 +4,7 @@ Welcome to the '''Nincraft Electric Boogaloo 2: Revenge of the Fallen''' wiki! T
 ===[[Blood-Magic-Changes|Blood Magic]]===
 ===[[EnderStorage-Changes|EnderStorage]]===
 ===[[Extra-Utilities-Changes|Extra Utilities]]===
+===[[Torcherino-Changes|Torcherino]]===
 ===[[Miscellaneous-Changes|Misc.]]===
 ==[[Generation-Changes|World & Ore Generation Changes]]==
 ===[[World-Generation-Changes|World Generation]]===
