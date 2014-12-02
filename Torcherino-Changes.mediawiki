@@ -1,0 +1,34 @@
+==Crafting Recipe Changes==
+{|class="wikitable"
+!colspan="3"|
+Torcherino
+|-
+|
+|Clock
+|
+|-
+|Soul Fragment
+|Torch
+|Soul Fragment
+|-
+|
+|Clock
+|
+|}
+
+{|class="wikitable"
+!colspan="3"|
+Torcherino
+|-
+|
+|Soul Fragment
+|
+|-
+|Clock
+|Torch
+|Clock
+|-
+|
+|Soul Fragment
+|
+|}
