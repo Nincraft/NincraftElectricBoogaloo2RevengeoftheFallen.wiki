@@ -9,5 +9,8 @@ EnderStorage was changed to prolong the time before players gain access to cross
 ==[[Extra-Utilities-Changes|Extra Utilities]]==
 Extra Utilities was changed to make their generators more expensive, as power generation should be more of a mid-game goal, rather than the first thing a player makes.
 
+==[[Torcherino-Changes|Torcherino]]==
+Torcherino was nerfed because the sheer utility of this torch is just too good for a recipe as simple as a torch and 4 clocks.  It will now cost 20% of the player's max health in the form of Extra Utilities' soul fragments.
+
 ==[[Miscellaneous-Changes|Misc.]]==
 Various other things have been changed throughout the pack, and those that don't fit into a mod listed above will be listed here.
