@@ -1,0 +1,32 @@
+==Crafting Recipe Changes==
+{| class="wikitable"
+!colspan="3"| Runic Altar
+|-
+|Living Rock
+|Living Rock
+|Living Rock
+|-
+|Living Rock
+|Mana Pearl/Mana Diamond
+|Living Rock
+|-
+|Ironwood Ingot
+|Prometheum Ingot
+|Ironwood Ingot
+|}
+
+{| class="wikitable"
+!colspan="3"| Terrestrial Agglomeration Plate
+|-
+|Lapis Block
+|Lapis Block
+|Lapis Block
+|-
+|Water Rune
+|Mithril Block
+|Fire Rune
+|-
+|Earth Rune
+|Mana Rune
+|Air Rune
+|}
