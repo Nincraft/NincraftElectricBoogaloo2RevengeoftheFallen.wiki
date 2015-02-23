@@ -2,6 +2,7 @@ Welcome to the '''Nincraft Electric Boogaloo 2: Revenge of the Fallen''' wiki! T
 
 ==[[Modpack-Changes|Crafting Recipe & Gameplay Mechanic Changes]]==
 ===[[Blood-Magic-Changes|Blood Magic]]===
+===[[Botania-Changes|Botania]]===
 ===[[EnderStorage-Changes|EnderStorage]]===
 ===[[Extra-Utilities-Changes|Extra Utilities]]===
 ===[[Torcherino-Changes|Torcherino]]===
