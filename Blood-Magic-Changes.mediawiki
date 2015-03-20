@@ -2,7 +2,7 @@ Blood Magic has had a few of its recipes altered to both make it harder to obtai
 
 ==Crafting Recipe Changes==
 {| class="wikitable"
-!colspan="3"| [https://github.com/Nincraft/NincraftElectricBoogaloo2RevengeoftheFallen/blob/master/scripts/NEB2%20Blood%20Magic%20Tweaks.zs#L36-L45 Empty Socket]
+!colspan="3"| [https://github.com/Nincraft/NincraftElectricBoogaloo2RevengeoftheFallen/blob/master/scripts/NEB2%20Blood%20Magic%20Tweaks.zs Empty Socket]
 |-
 |Weak Blood Shard
 |Any Glass Block
@@ -19,7 +19,7 @@ Blood Magic has had a few of its recipes altered to both make it harder to obtai
 
 ==Ritual of Binding Changes==
 
-===[https://github.com/Nincraft/NincraftElectricBoogaloo2RevengeoftheFallen/blob/master/scripts/NEB2%20Blood%20Magic%20Tweaks.zs#L50-L54 Bound Equipment]===
+===[https://github.com/Nincraft/NincraftElectricBoogaloo2RevengeoftheFallen/blob/master/scripts/NEB2%20Blood%20Magic%20Tweaks.zs Bound Equipment]===
 * '''Bound Axe''': Now requires throwing in a ''Sanguinite Axe'', rather than a ''Diamond Axe''.
 * '''Bound Pickaxe''': Now requires throwing in a ''Sanguinite Pickaxe'', rather than a ''Diamond Pickaxe''.
 * '''Bound Shovel''': Now requires throwing in a ''Sanguinite Shovel'', rather than a ''Diamond Shovel''.
